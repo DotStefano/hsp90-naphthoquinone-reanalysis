@@ -133,9 +133,8 @@ python python/extract_figure_data.py path/to/thesis.pdf
 
 Simonetti Macaya, S. (2020). *Síntesis y evaluación antitumoral de moléculas híbridas
 feniltiazolo-naftoquinona como inhibidores de HSP90.* Memoria de Título, Ingeniería en
-Biotecnología, Universidad Andrés Bello, Viña del Mar, Chile. Supervisors: Dr. Jorge
-Soto Delgado and Dr. Fernando Faunes Quinteros. Funded by Proyecto Núcleo UNAB
-DI-37-18/N.
+Biotecnología, Universidad Andrés Bello, Viña del Mar, Chile. Funded by Proyecto Núcleo
+UNAB DI-37-18/N.
 
 ## Author
 
