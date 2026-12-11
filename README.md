@@ -139,9 +139,7 @@ DI-37-18/N.
 
 ## Author
 
-Stefano Simonetti Macaya — MSc, doctoral researcher (Dr. sc. hum., Heidelberg), working
-as a biostatistician at ICANS Strasbourg.
-[ORCID 0000-0002-0624-102X](https://orcid.org/0000-0002-0624-102X)
+[Stefano Simonetti Macaya](https://orcid.org/0000-0002-0624-102X)
 
 ## Licence
 
